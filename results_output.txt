@@ -1,0 +1,30 @@
+
+AI RESUME ANALYZER - ANALYSIS REPORT
+Generated: 2026-04-04 00:05:36
+
+=== RESUME SUMMARY ===
+Skills Found: 5
+Education: 2
+Experience: 0 years
+
+=== TOP SKILLS ===
+Machine Learning
+Java
+Python
+Go
+Git
+
+=== RESUME SCORE ===
+Overall Score: 63.17/100
+Skills Score: 25/30
+Education Score: 20/20
+Experience Score: 5/30
+Content Quality: 13.17/20
+
+=== TOP JOB MATCHES ===
+
+1. AI/ML Intern at TCS - 53.0099983215332% match
+2. Data Scientist at Google - 46.959999084472656% match
+3. Quality Assurance Engineer at Cisco - 46.959999084472656% match
+4. Research Scientist at OpenAI - 46.869998931884766% match
+5. Security Engineer at Fortinet - 46.0099983215332% match

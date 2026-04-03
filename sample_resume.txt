@@ -1,0 +1,86 @@
+SAMPLE RESUME FOR TESTING
+=====================================================
+
+DHANYA SHARMA
+Email: dhanya.sharma@email.com | Phone: +91-XXX-XXX-XXXX
+LinkedIn: linkedin.com/in/dhanyasharma
+
+=====================================================
+PROFESSIONAL SUMMARY
+=====================================================
+Results-driven Machine Learning Engineer with 3+ years of experience in developing and deploying AI/ML solutions. Proficient in Python, TensorFlow, PyTorch, and cloud technologies. Strong background in data analysis, NLP, and computer vision projects.
+
+=====================================================
+TECHNICAL SKILLS
+=====================================================
+Programming Languages: Python, Java, JavaScript, C++
+Machine Learning: TensorFlow, PyTorch, Scikit-learn, Keras
+Data Analysis: Pandas, NumPy, Tableau, Power BI
+NLP & AI: NLTK, SpaCy, Transformers, NLP
+Deep Learning: CNNs, RNNs, Transformers
+Database: SQL, MongoDB, PostgreSQL, Redis
+Cloud: AWS, Azure, GCP
+DevOps: Docker, Kubernetes, Jenkins, Git
+Web: REST API, Flask, Django, React
+Soft Skills: Problem Solving, Leadership, Communication, Agile
+
+=====================================================
+WORK EXPERIENCE
+=====================================================
+
+Senior Machine Learning Engineer | Tech Company Inc. | Jan 2022 - Present
+- Lead ML projects for recommendation systems, improved accuracy by 23%
+- Deployed 5+ models to production using Docker and Kubernetes
+- Mentored 3 junior engineers in ML best practices
+- Reduced inference time by 40% through optimization
+
+ML Engineer | DataX Solutions | Jun 2020 - Dec 2021
+- Developed NLP models for sentiment analysis achieving 87% accuracy
+- Built data pipeline processing 1M+ records daily
+- Implemented CI/CD pipelines using Jenkins and Git
+- Presented technical solutions to executive leadership
+
+Data Scientist Intern | AI Labs | Jan 2020 - May 2020
+- Analyzed customer data and created predictive models
+- Built dashboards using Tableau for stakeholder reporting
+- Collaborated with cross-functional teams on 4 ML projects
+
+=====================================================
+EDUCATION
+=====================================================
+
+B.Tech in Artificial Intelligence and Machine Learning
+Institute of Technology, India | 2019
+GPA: 3.8/4.0
+Relevant Coursework: Deep Learning, NLP, Computer Vision, Data Science
+
+=====================================================
+CERTIFICATIONS
+=====================================================
+- AWS Certified Solutions Architect - Associate
+- TensorFlow Developer Certificate
+- Google Cloud Professional ML Engineer
+
+=====================================================
+PROJECTS
+=====================================================
+
+Smart Resume Analyzer (Personal Project)
+- Built GenAI system for resume parsing and job matching
+- Implemented sentence embeddings for similarity analysis
+- Created interactive Streamlit interface with visualizations
+- Deployed locally with real job database
+
+Image Classification Model (Academic)
+- Developed CNN model for medical image classification
+- Achieved 91% accuracy on test dataset
+- Used TensorFlow and trained on GPU
+
+=====================================================
+ACHIEVEMENTS
+=====================================================
+- Published research paper on "Deep Learning for NLP" in IEEE conference
+- First place in ML hackathon 2021 with 150+ participants
+- Improved team productivity by automating manual processes by 50%
+
+=====================================================
